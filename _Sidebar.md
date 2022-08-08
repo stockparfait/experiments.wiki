@@ -1,4 +1,4 @@
-- [Home](Home.md)
+- [Home](https://github.com/stockparfait/experiments/wiki)
   - Subpages
   - Go
   - Here
